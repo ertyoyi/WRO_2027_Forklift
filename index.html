@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>WRO start</title>
+</head>
+<body style="color: black; font-family: Franklin Gothic Medium; background-color: silver;">
+<div id="site-content">
+<h1 style="color: maroon; font-family: cursive; text-align: center; font-size: 40px;"><b><u> Welcome to [team name] </b></u></h1>
+<h1 style="font-size: 30px; font-family: algerian; color: darkgreen;"> Hey everyone its me, creator of this website and in this website we would see like what challenges we faced during participating and building the model for the WRO... </h1>
+<p style="font-size: 25px;"> All this preparation and thinking started on December 19, 2026, when I got to know that India won first prize in the       "Future-Engineers" category of WRO. At that time, it didn't seem like that big a deal at first but when I looked at what the actual motive of the competition was, which is building a model to perform a real task autonomously, it clicked. It isn't like a theoretical exam; it's a practical competition where nothing works on the first try until you test, troubleshoot, refine your code and wiring, and make the whole machine perform reliably on its own.</p>
+<h1 style="color: maroon; font-family: cursive; text-align: center; font-size: 40px;"><b><u> Meet our partners </u></b></h1>
+<table border=3 bordercolor='green' align='center' height=300 width=90%>
+      <tr>
+        <th style="font-size: 30px;"><b><u>Name of the Partner</b></u></th>
+        <th style="font-size: 30px;"><b><u>Its Designation</b></u></th>
+        <th style="font-size: 30px;"><b><u>Role in the group</b></u></th>
+      </tr>
+      <tr>
+        <th style="font-size: 25px;">adult name</th>
+        <th style="font-size: 25px;">coach</th>
+        <td>Guides strategy and competition rules, reviews safety and testing plans, and helps keep the team organized—without building or coding the robot                                                                           for the students.</td>
+      </tr> 
+      <tr>
+        <th style="font-size: 25px;">studnet name</th>
+        <th style="font-size: 25px;">partner 1</th>
+        <td>work of the partner</td>
+      </tr>
+      <tr>
+        <th style="font-size: 25px;">studnet name</th>
+        <th style="font-size: 25px;">partner 2</th>
+        <td>work of the partner</td>
+      </tr>
+    </tbody>
+  </table>
+<h1 style="color: maroon; font-family: cursive; text-align: center; font-size: 40px;"><b><u> See Our Progression </u></b></h1>
+<table border=3 bordercolor='green' align='center' width=90%>
+      <tr>
+        <th style="font-size: 30px;"><b><u>Name of the Stage</b></u></th>
+        <th style="font-size: 30px;"><b><u>....</b></u></th>
+      </tr>
+      <tr>
+        <th style="font-size: 25px;">First Digital build</th>
+        <th style="font-size: 25px;"><a href="first-digital-build.html" target="_blank">Visit</a><BR></th>
+      </tr> 
+      <tr>
+        <th style="font-size: 25px;"></th>
+        <th style="font-size: 25px;"></th>
+      </tr>
+      <tr>
+        <th style="font-size: 25px;"></th>
+        <th style="font-size: 25px;"></th>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="desktop-only-block" style="display:none; max-width:640px; margin:60px auto; padding:24px; border:1px solid #444; border-radius:8px; font-family:sans-serif; text-align:center;">
+  <h2>Desktop or Laptop Only</h2>
+  <p>This website is only available on desktop and laptop computers. Please open it on a laptop or desktop browser.</p>
+</div>
+
+<script>
+  (function () {
+    const ua = navigator.userAgent || "";
+    const width = window.innerWidth || screen.width || 0;
+
+    const isMobileOrTablet = /Mobi|Android|iPhone|iPad|iPod|Tablet|Kindle|Silk|BlackBerry|IEMobile|Opera Mini|webOS/i.test(ua);
+    const isTVOrConsole = /SmartTV|Smart-TV|AppleTV|HbbTV|Viera|BRAVIA|NetCast|Web0S|Tizen|Roku|CrKey|GoogleTV|Android TV|Xbox|PlayStation|NintendoBrowser/i.test(ua);
+    const isVR = /OculusBrowser|Quest|Mobile VR|PicoBrowser|Gear VR/i.test(ua);
+    const isSmallScreen = width > 0 && width < 900;
+
+    const blockAccess = isMobileOrTablet || isTVOrConsole || isVR || isSmallScreen;
+
+    if (blockAccess) {
+      const siteContent = document.getElementById("site-content");
+      const blockBox = document.getElementById("desktop-only-block");
+      if (siteContent) siteContent.style.display = "none";
+      if (blockBox) blockBox.style.display = "block";
+    }
+  })();
+</script>
+</body>
+</html>
