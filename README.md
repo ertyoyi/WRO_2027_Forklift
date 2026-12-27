@@ -15,6 +15,7 @@ We are team [Team Name] and are competing in WRO 2027 'Future Engineers' categor
 
 
 ### 1.1 The Team
+---
 {An Image Will Be here}
 
 | **Name of the Partner** | **Designation** | **Grade** | **Role in the group** |
