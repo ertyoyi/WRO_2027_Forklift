@@ -9,7 +9,15 @@ Hey! its me, Creator of this repository and this repository will tell what chall
 ---
 
 ## 1. Introduction
+We are team [Team Name] and are competing in WRO 2027 'Future Engineers' category. This is our first time competing in WRO.
+
+
 
 ### 1.1 The Team
-Details about you and your teammate.
+
+| **Name of the Partner** | **Designation** | **Grade** | **Role in the group** |
+| :--- | :--- | :--- |:--- |
+| **adult name** | **coach** | N.A. |Guides strategy and competition rules, reviews safety and testing plans, and helps keep the team organized—without building or coding the robot for the students. |
+| **student name** | **partner 1** | 9 |work of the partner |
+| **student name** | **partner 2** | 9 |work of the partner |
 
