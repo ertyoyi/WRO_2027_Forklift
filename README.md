@@ -20,7 +20,7 @@ We are team [Team Name] and are competing in WRO 2027 'Future Engineers' categor
 
 | **Name of the Partner** | **Designation** | **Grade** | **Role in the group** |
 | :--- | :--- | :--- |:--- |
-| **adult name** | **coach** | N.A. |Guides strategy and competition rules, reviews safety and testing plans, and helps keep the team organized—without building or coding the robot for the students. |
+| **adult name** | **coach** | N.A. |Guides strategy and competition rules, reviews safety and testing plans, and helps keep the team organized. |
 | **student name** | **partner 1** | 9 |work of the partner |
 | **student name** | **partner 2** | 9 |work of the partner |
 
