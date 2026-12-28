@@ -9,7 +9,14 @@ Hey! its me, Creator of this repository and this repository will tell what chall
 1. [Introduction](#1-introduction)
    - [1.1 The Team](#11-the-team)
    - [1.2 Vision](#12-vision)
-1. [Digital Simulation](#2-digital-simulation)
+2. [Project Planning](#2-Project-Planning)
+   - [2.1 The Team](#21-the-team) 
+
+
+
+
+
+
 ---
 
 ## 1. Introduction
@@ -33,4 +40,8 @@ As a first-time WRO team, our goal is to build a reliable, modular autonomous ro
 
 ---
 
-## 2. Digital Simulation 
+## 2. Project Planning 
+
+As we knew that by official sources stating that next WRO competition will be dedicated on smart warehouse where there would be involvement of creates being dropped off in a specific designated sector or area according to some clues.  
+
+
