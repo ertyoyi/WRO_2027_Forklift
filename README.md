@@ -12,6 +12,9 @@ Hey! It's me, the creator of this repository. Here, we'll document the real chal
 2. [Project Planning](#2-project-planning)
    - [2.1 Core Constraints](#21-core-constraints)
    - [2.2 Decision](#22-decision)
+3. [Digital Simulation](#3-Digital-Simulation)
+
+
 ---
 
 ## 1. Introduction
@@ -52,4 +55,6 @@ Based on official clues about the upcoming WRO season theme, the next competitio
 Because of the constraints listed above—especially our limited component library and zero-rupee prep phase—we decided to **build and test the robot digitally on a PC first** before purchasing any physical hardware.
 
 By creating a lightweight browser-based simulation, we can test our smart warehouse logic, navigation rules, and crate-handling strategy directly on our computer without spending money or risking hardware damage early on.
+---
 
+## 3. Digital Simulation
