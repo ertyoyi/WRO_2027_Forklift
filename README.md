@@ -28,7 +28,9 @@ We are team [Team Name] and are competing in WRO 2027 'Future Engineers' categor
 
 ### 1.2 Vision
 
+
 As a first-time WRO team, our goal is to build a reliable, modular autonomous robot from scratch rather than relying on off-the-shelf kits. We want to understand every layer of our machine—from power safety and wiring to low-level motor control and onboard computer vision—so our design is easy to debug, improve, and document openly for other students.
+
 ---
 
 ## 2. Digital Simulation 
