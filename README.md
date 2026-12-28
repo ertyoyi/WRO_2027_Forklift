@@ -48,3 +48,4 @@ As we knew that by official sources stating that next WRO competition will be de
 
 **We faced many difficulties while thinking how we would simulate the core idea of smart warehouse due to some constrains as**:- 
 - **Limited Component Library & Hardware Access:** We currently lack a ready-made library of robotics components (chassis parts, specialized sensors, mounts, and spare electronics) for rapid physical prototyping and testing.
+- **Zero-Rupee Prep Phase:** No hardware or registration spending until the official **WRO India 2027** rules (January 15, 2027) and our post-exam budget (March 20, 2027) are confirmed.
