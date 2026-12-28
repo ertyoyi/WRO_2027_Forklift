@@ -62,6 +62,6 @@ By creating a lightweight browser-based simulation, we can test our smart wareho
 
 We knew that we would be creating a website for the digital simulation, so we started with the basic rules and core simulation loop first.
 
-### 3.1 First Rule Implementation
+### 3.1 First Rule Implimentation
 
 We built our initial simulation around one core rule: **if there is a crate, the vehicle moves to that crate, picks it up, and drops it off in its designated sector.** 
