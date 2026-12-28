@@ -6,6 +6,7 @@ Hey! its me, Creator of this repository and this repository will tell what chall
 
 1. [Introduction](#1-introduction)
    - [1.1 The Team](#11-the-team)
+   - [1.2 Vision](#12-vision)
 
 ---
 
