@@ -1,7 +1,9 @@
 # [Team Name] — WRO 2027 Autonomous Vehicle for Future Engineers
 
 Hey! its me, Creator of this repository and this repository will tell what challenges we faced during participating and building the model for the WRO...
+
 ---
+
 # Table of Contents
 
 1. [Introduction](#1-introduction)
@@ -11,20 +13,21 @@ Hey! its me, Creator of this repository and this repository will tell what chall
 ---
 
 ## 1. Introduction
----
-We are team [Team Name] and are competing in WRO 2027 'Future Engineers' category. This is our first time competing in WRO.
----
 
+We are team [Team Name] and are competing in WRO 2027 'Future Engineers' category. This is our first time competing in WRO.
+
+---
 
 ### 1.1 The Team
----
+
 {An Image Will Be here}
 
 | **Name of the Partner** | **Designation** | **Grade** | **Role in the group** |
-| :--- | :--- | :--- |:--- |
-| **adult name** | **coach** | N.A. |Guides strategy and competition rules, reviews safety and testing plans, and helps keep the team organized. |
-| **student name** | **partner 1** | 9 |work of the partner |
-| **student name** | **partner 2** | 9 |work of the partner |
+| :--- | :--- | :--- | :--- |
+| **adult name** | **coach** | N.A. | Guides strategy and competition rules, reviews safety and testing plans, and helps keep the team organized. |
+| **student name** | **partner 1** | 9 | work of the partner |
+| **student name** | **partner 2** | 9 | work of the partner |
 
 ### 1.2 Vision
+
 As a first-time WRO team, our goal is to build a reliable, modular autonomous robot from scratch rather than relying on off-the-shelf kits. We want to understand every layer of our machine—from power safety and wiring to low-level motor control and onboard computer vision—so our design is easy to debug, improve, and document openly for other students.
