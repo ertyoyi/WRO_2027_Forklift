@@ -72,7 +72,129 @@ We built our initial simulation around one core rule: **if there is a crate, the
 
 This is a simple UI with options like **Auto Drive** and **Reset Floor** and the placement of crates and drop-off area were pre-placed where **orange boxes** represent crates and **green area** marks drop off area.
 
-''' <!DOCTYPE html>
+''' 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WRO 2027 — Clean Digital Simulation Start</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #111827;
+      color: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+    }
+    .panel {
+      max-width: 1040px;
+      margin: auto;
+      background: #1f2937;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    button {
+      border: none;
+      padding: 9px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      color: #fff;
+    }
+    button.off {
+      background: #374151;
+    }
+    button.on {
+      background: #059669;
+    }
+    button.reset {
+      background: #2563eb;
+    }
+    button.reset:hover {
+      background: #1d4ed8;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      max-width: 1000px;
+      height: 520px;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <div class="controls">
+      <button id="autoBtn" class="off">Auto Mode: OFF</button>
+      <button id="resetBtn" class="reset">Reset Floor</button>
+    </div>
+
+    <canvas id="floor" width="1000" height="520"></canvas>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('floor');
+    const ctx = canvas.getContext('2d');
+
+    let autoMode = false;
+    let carried = false;
+    let delivered = false;
+
+    const dropSector = { x: 800, y: 210, w: 110, h: 100 };
+    const crate = { x: 520, y: 236, w: 48, h: 48 };
+
+    const robot = {
+      x: 130,
+      y: 238,
+      w: 56,
+      h: 44,
+      angle: 0,
+      speed: 2.2,
+      turnSpeed: 0.08
+    };
+
+    function resetFloor() {
+      autoMode = false;
+      carried = false;
+      delivered = false;
+
+      robot.x = 130;
+      robot.y = 238;
+      robot.angle = 0;
+
+      crate.x = 520;
+      crate.y = 236;
+
+      const btn = document.getElementById('autoBtn');
+      btn.textContent = 'Auto Mode: OFF';
+      btn.className = 'off';
+    }
+
+    document.getElementById('autoBtn').addEventListener('click', () => {
+      autoMode = !autoMode;
+      const btn = document.getElementById('autoBtn');
+      btn.textContent = autoMode ? 'Auto Mode: ON' : 'Auto Mode: OFF';
+      btn.className = autoMode ? 'on' : 'off';
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', resetFloor);
+
+    function normalizeAngle(a) {
+      while (a > Math.PI) a -= Math.PI * 2;
+      while (a < -Math.PI) a += Math.PI * 2;
+      return a;
+    }
+
+    function moveToward(targetX, targetY, reachDist) {
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
