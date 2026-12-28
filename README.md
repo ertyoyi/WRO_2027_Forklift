@@ -14,7 +14,7 @@ Hey! It's me, the creator of this repository. Here, we'll document the real chal
    - [2.2 Decision](#22-decision)
 3. [Digital Simulation](#3-Digital-Simulation)
    - [3.1 First Rule Implimentation](#31-First-Rule-Implimentation)
-   - [3.2 Random Crates and drop off](#32-RandomCratesanddropoff)
+   - [3.2 Random Crates and drop off](#32-Random-Crates-and-drop-off)
 ---
 
 ## 1. Introduction
