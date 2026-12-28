@@ -46,3 +46,4 @@ As we knew that by official sources stating that next WRO competition will be de
 
 ### 2.1 Core Constraints
 
+we faced many difficulties while thinking how we would simulate the core idea of smart warehouse due to some constrains as:- 
