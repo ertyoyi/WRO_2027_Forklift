@@ -13,7 +13,7 @@ Hey! It's me, the creator of this repository. Here, we'll document the real chal
    - [2.1 Core Constraints](#21-core-constraints)
    - [2.2 Decision](#22-decision)
 3. [Digital Simulation](#3-Digital-Simulation)
-
+   - [3.1 First Rule Implimentation](#31-First-Rule-Implimentation)
 
 ---
 
@@ -59,3 +59,7 @@ By creating a lightweight browser-based simulation, we can test our smart wareho
 ---
 
 ## 3. Digital Simulation
+
+We knew that we will creating a website for digital simulation so first we started with basic rules and simulation.
+
+### 3.1 First Rule Implimentation
