@@ -11,6 +11,7 @@ Hey! its me, Creator of this repository and this repository will tell what chall
 ---
 
 ## 1. Introduction
+---
 We are team [Team Name] and are competing in WRO 2027 'Future Engineers' category. This is our first time competing in WRO.
 ---
 
