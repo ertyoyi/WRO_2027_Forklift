@@ -65,4 +65,5 @@ We knew that we would be creating a website for the digital simulation, so we st
 ### 3.1 First Rule Implimentation
 
 We built our initial simulation around one core rule: **if there is a crate, the vehicle moves to that crate, picks it up, and drops it off in its designated sector.** 
+
 ![First Rule Implementation Simulation](./images/First%20Rule%20Implementation%20photo.png)
