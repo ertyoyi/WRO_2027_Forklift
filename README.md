@@ -68,6 +68,8 @@ We built our initial simulation around one core rule: **if there is a crate, the
 
 ![First Rule Implementation Simulation](./images/First%20Rule%20Implementation%20photo.png)
 
+![First Rule Implementation Simulation](./images/First%20Rule%20Implementation%20photo.png)
+
 
 
 This is a simple UI with options like **Auto Drive** and **Reset Floor** and the placement of crates and drop-off area were pre-placed where **orange boxes** represent crates and **green area** marks drop off area.
