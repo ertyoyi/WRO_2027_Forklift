@@ -72,7 +72,8 @@ We built our initial simulation around one core rule: **if there is a crate, the
 
 ---
 
-https://github.com/user-attachments/assets/1733fd86-02bc-4bda-858e-ec7bdaa90d56
+https://github.com/user-attachments/assets/f393435b-cc9d-447d-b344-5607fdeb3160
+
 
 
 
