@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/1733fd86-02bc-4bda-858e-ec7bdaa90d56
+
+
+
+https://github.com/user-attachments/assets/10d17a21-6be7-4f14-a781-e7be48e9019f
+
 # [Team Name] — WRO 2027 Autonomous Vehicle for Future Engineers
 
 Hey! It's me, the creator of this repository. Here, we'll document the real challenges we face while participating in and building our model for WRO 2027.
