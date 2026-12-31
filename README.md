@@ -76,7 +76,7 @@ We built our initial simulation around one core rule: **if there is a crate, the
 
 ![First Rule Implementation Simulation](./images/First%20Rule%20Implementation%20photo.png)
 
-![First Rule Implementation Simulation](./videos/ScreenRecording2026-12-30185506.mp4)
+https://github.com/user-attachments/assets/1733fd86-02bc-4bda-858e-ec7bdaa90d56
 
 
 
