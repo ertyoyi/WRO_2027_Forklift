@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/f393435b-cc9d-447d-b344-5607fdeb3160
 
 This is a simple UI with options like **Auto Drive** and **Reset Floor** and the placement of crates and drop-off area were pre-placed where **orange boxes** represent crates and **green area** marks drop off area.
 
-If you want to see the code of the simulation click ![here](<code files/forklift.html>)
+If you want to see the code of the simulation click ![here](<Code Files/forklift.html>)
 
 
 
